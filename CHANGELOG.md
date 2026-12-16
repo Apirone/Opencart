@@ -1,3 +1,7 @@
+### Version 2.2.1
+* Added Solana and Solana's USDC, USDT tokens.
+* The SDK updated to 2.2.2
+
 ### Version 2.2.0
 * The SDK updated to 2.2.0 - CRITICAL SECURITY UPDATE
 
